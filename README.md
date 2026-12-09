@@ -8,7 +8,7 @@
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Demo : 
-https://github.com/user-attachments/assets/77b0841a-01ed-4b70-afa3-bd194238d043
+<img width="2704" height="1744" alt="WhatsApp Image 2026-12-09 at 6 11 33 PM" src="https://github.com/user-attachments/assets/c9c251d5-ea44-4754-8890-5962ce85c71d" />
 
 ---
 
