@@ -7,6 +7,9 @@
 [![Tests](https://img.shields.io/badge/Tests-12%20passing-brightgreen.svg)](#-testing)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+Demo : 
+https://github.com/user-attachments/assets/77b0841a-01ed-4b70-afa3-bd194238d043
+
 ---
 
 ## ✨ Features
